@@ -1,0 +1,9 @@
+{
+  "smoothunload": {
+    "settings": {
+      "enabled": {
+        "name": "Enabled"
+      }
+    }
+  }
+}
